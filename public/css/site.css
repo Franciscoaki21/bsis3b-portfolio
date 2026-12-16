@@ -1,4 +1,4 @@
-:root { --ink:#10302e; --sand:#fff6e9; --coral:#ff6b4a; --teal:#19a59b; --butter:#ffd166; }
+:root { --ink:#10302e; --sand:#f0f7ff; --coral:#ff6b4a; --teal:#19a59b; --butter:#ffd166; }
 html { scroll-behavior:smooth; }
 body { font-family:'Manrope',sans-serif; background:var(--sand); color:var(--ink); }
 h1,h2,h3,.navbar-brand { font-family:'Syne',sans-serif; font-weight:800; }
