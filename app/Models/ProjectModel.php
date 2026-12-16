@@ -15,6 +15,7 @@ class ProjectModel
             new Project('Barangay Records System', 'Resident records', 'Issues residency, indigency and clearance certificates and keeps resident records.', ['PHP', 'MySQL']),
             new Project('Org Membership System', 'School organization tool', 'Students join organizations and officers approve members from a simple dashboard.', ['PHP', 'MySQL']),
             new Project('Library Management System', 'Desktop app', 'Java library system built as the final requirement for Programming NC III.', ['Java']),
+new Project('Team Portfolio', 'Website', 'Our portfolio built with CodeIgniter 4.', ['PHP', 'Bootstrap']),
         ];
     }
 
