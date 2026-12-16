@@ -5,7 +5,7 @@
         <div class="row align-items-center g-5">
             <div class="col-lg-7">
                 <p class="tag"><?= esc(config('Site')->program) ?> &middot; <?= esc(config('Site')->school) ?></p>
-                <h1>Two student developers. <span class="mark">One portfolio.</span></h1>
+                <h1>Two sweet couple developers. <span class="mark">One portfolio.</span></h1>
                 <p class="lead">We design and build web systems with CodeIgniter 4, MySQL and Bootstrap. Take a look at who we are and what we have made.</p>
                 <a href="<?= base_url('projects') ?>" class="btn btn-coral btn-lg me-2">See our projects</a>
                 <a href="<?= base_url('contact') ?>" class="btn btn-ghost btn-lg">Say hello</a>
