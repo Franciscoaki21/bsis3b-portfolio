@@ -13,7 +13,7 @@ class MemberModel
         return [
             new Member(
                 'Achilles Francisco', 'Student Developer',
-                'BSIS-3B student who enjoys building web systems, from database design to the final page.',
+                'BSIS-3B humble student who enjoys vibe coding, from scratch to output HAHA.',
                 'img/members/achilles.jpg',
                 ['PHP', 'CodeIgniter 4', 'MySQL', 'Java', 'Bootstrap'],
                 'https://github.com/Franciscoaki21',
